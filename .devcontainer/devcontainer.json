@@ -1,0 +1,13 @@
+{
+  "name": "ProofFlow",
+  "dockerComposeFile": "../docker-compose.yml",
+  "service": "api",
+  "workspaceFolder": "/workspace",
+  "features": {
+    "ghcr.io/devcontainers/features/node:1": {
+      "version": "22"
+    }
+  },
+  "forwardPorts": [3000, 8000, 5432, 6379, 9001, 8025],
+  "postCreateCommand": "python scripts/doctor.py"
+}

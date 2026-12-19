@@ -1,0 +1,16 @@
+{
+  "name": "ProofFlow — Civic Repair Verification",
+  "short_name": "ProofFlow",
+  "description": "Treats closed as a claim to verify: provenance-backed civic repair tracking.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F8FA",
+  "theme_color": "#0F766E",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

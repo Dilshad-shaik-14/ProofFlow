@@ -1,0 +1,31 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    @apply bg-[#F7F8FA] text-[#111827] antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-civic-700;
+  }
+}
+
+.pf-card {
+  @apply bg-white border border-slate-200/90 rounded-xl shadow-[0_1px_2px_rgba(15,23,42,0.03)];
+}
+
+.pf-btn-primary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg bg-civic-700 px-4 py-2.5 text-sm font-medium text-white transition hover:bg-civic-800 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.pf-btn-secondary {
+  @apply inline-flex items-center justify-center gap-2 rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-sm font-medium text-slate-700 transition hover:bg-slate-50 disabled:opacity-50 disabled:cursor-not-allowed;
+}
+
+.pf-input {
+  @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 placeholder:text-slate-400 focus:border-civic-700 focus:outline-none focus:ring-2 focus:ring-civic-700/15;
+}

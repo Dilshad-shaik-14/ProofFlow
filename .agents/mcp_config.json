@@ -1,0 +1,26 @@
+{
+  "mcpServers": {
+    "context7": {
+      "command": "npx",
+      "args": ["-y", "@upstash/context7-mcp@1.0.14"]
+    },
+    "playwright": {
+      "command": "npx",
+      "args": ["-y", "@playwright/mcp@0.0.28"]
+    },
+    "proofflow-dev": {
+      "command": "python",
+      "args": ["tools/mcp/server.py"],
+      "env": {
+        "APP_ENV": "dev"
+      },
+      "enabledTools": [
+        "list_transitions",
+        "run_trust_fixture",
+        "explain_verdict",
+        "check_recurrence",
+        "seed_dev_db"
+      ]
+    }
+  }
+}
